@@ -1,0 +1,24 @@
+{
+  "weighting": "balanced",
+  "seed": 2026,
+  "best_val_macro_f1": 0.5606,
+  "best_stage": "finetune",
+  "best_epoch": 31,
+  "finetuned_layers": 30,
+  "class_weight": {
+    "akiec": 4.341708542713568,
+    "bcc": 2.8896321070234112,
+    "bkl": 1.2914798206278026,
+    "df": 10.409638554216867,
+    "mel": 1.25764192139738,
+    "nv": 0.2151394422310757,
+    "vasc": 9.094736842105263
+  },
+  "args": {
+    "weighting": "balanced",
+    "head_epochs": 12,
+    "finetune_epochs": 20,
+    "patience": 5,
+    "batch_size": 32
+  }
+}

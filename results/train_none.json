@@ -1,0 +1,16 @@
+{
+  "weighting": "none",
+  "seed": 2026,
+  "best_val_macro_f1": 0.5459,
+  "best_stage": "finetune",
+  "best_epoch": 17,
+  "finetuned_layers": 30,
+  "class_weight": null,
+  "args": {
+    "weighting": "none",
+    "head_epochs": 12,
+    "finetune_epochs": 20,
+    "patience": 5,
+    "batch_size": 32
+  }
+}
