@@ -1,0 +1,8 @@
+# Lower bounds only, so Colab/Kaggle keep their preinstalled CUDA-matched TensorFlow.
+# Keras 3 (bundled from TF 2.16) is needed for the .keras checkpoint format.
+tensorflow>=2.16
+kagglehub>=0.3
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
